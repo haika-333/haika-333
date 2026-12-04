@@ -3,7 +3,7 @@
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Animals%20and%20Nature/Glowing%20Star.webp" alt="Glowing Star" width="22" height="22" /> About
 
 ```yaml
-name: Haika (yamabukiruri)
+name: Haika (haika-333)
 role: Web Engineer
 since: 2023.10
 stack: ["Next.js", "React", "TypeScript", "Go"]
@@ -23,7 +23,7 @@ stack: ["Next.js", "React", "TypeScript", "Go"]
 
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Animals%20and%20Nature/Glowing%20Star.webp" alt="Glowing Star" width="22" height="22" /> Activity
 
-[![yamabukiruri's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=yamabukiruri&theme=tokyo-night&hide_title=true&hide_border=true&area=true&area_color=4169E1&line=87CEEB&point=FFFFFF&bg_color=0d1117)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![haika-333's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=haika-333&theme=tokyo-night&hide_title=true&hide_border=true&area=true&area_color=4169E1&line=87CEEB&point=FFFFFF&bg_color=0d1117)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 <br>
 
