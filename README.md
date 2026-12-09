@@ -19,7 +19,7 @@ stack: ["Next.js", "TypeScript", "Go", "MySQL"]
   <img src="https://skillicons.dev/icons?i=nextjs,ts,golang,mysql" />
 </p>
 
-**Also used**
+**Previously used**
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,php,sqlite" />
