@@ -14,16 +14,10 @@ stack: ["Next.js", "React", "TypeScript", "Go"]
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Animals%20and%20Nature/Glowing%20Star.webp" alt="Glowing Star" width="22" height="22" /> Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,golang,php,mysql,docker,git,vscode" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,golang,php,mysql,sqlite,docker,git,vscode" />
 </p>
 
-<sub>Others — **Cursor** · **OrbStack** · **Claude Code**</sub>
-
-<br>
-
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Animals%20and%20Nature/Glowing%20Star.webp" alt="Glowing Star" width="22" height="22" /> Activity
-
-[![haika-333's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=haika-333&theme=tokyo-night&hide_title=true&hide_border=true&area=true&area_color=4169E1&line=87CEEB&point=FFFFFF&bg_color=0d1117)](https://github.com/ashutosh00710/github-readme-activity-graph)
+<sub>Others — **Claude Code** · **Codex** · **Antigravity** · **OrbStack**</sub>
 
 <br>
 
